@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T12:00:46",
-  "last_updated_str": "Sunday, 06 December 2026 at 12:00 PM",
+  "last_updated": "2026-12-06T16:00:47",
+  "last_updated_str": "Sunday, 06 December 2026 at 04:00 PM",
   "stations": [
     {
       "name": "7-Eleven Logan Village",
@@ -23,9 +23,9 @@
     {
       "name": "Shell Logan Village",
       "fuels": {
-        "91": 198.9,
-        "95": 214.9,
-        "98": 223.9,
+        "91": 200.9,
+        "95": 216.9,
+        "98": 225.9,
         "diesel": 265.9
       }
     },
@@ -77,9 +77,9 @@
     {
       "name": "7-Eleven Loganlea",
       "fuels": {
-        "91": 199.9,
-        "95": 216.9,
-        "98": 225.9,
+        "91": 201.9,
+        "95": 218.9,
+        "98": 227.9,
         "diesel": 265.9
       }
     },
