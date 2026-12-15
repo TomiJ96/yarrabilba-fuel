@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T12:00:55",
-  "last_updated_str": "Tuesday, 15 December 2026 at 12:00 PM",
+  "last_updated": "2026-12-15T16:00:50",
+  "last_updated_str": "Tuesday, 15 December 2026 at 04:00 PM",
   "stations": [
     {
       "name": "7-Eleven Logan Village",
@@ -23,27 +23,27 @@
     {
       "name": "Shell Logan Village",
       "fuels": {
-        "91": 200.9,
+        "91": 201.9,
         "95": null,
-        "98": 225.9,
+        "98": 226.9,
         "diesel": 259.9
       }
     },
     {
       "name": "Ampol Yarrabilba",
       "fuels": {
-        "91": 200.9,
-        "95": 217.9,
-        "98": 227.9,
+        "91": 201.9,
+        "95": 218.9,
+        "98": 228.9,
         "diesel": 264.9
       }
     },
     {
       "name": "Ampol Yarrabilba South",
       "fuels": {
-        "91": 200.9,
-        "95": 217.9,
-        "98": 227.9,
+        "91": 201.9,
+        "95": 218.9,
+        "98": 228.9,
         "diesel": 264.9
       }
     },
