@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-26T12:00:55",
-  "last_updated_str": "Saturday, 26 December 2026 at 12:00 PM",
+  "last_updated": "2026-12-26T16:00:50",
+  "last_updated_str": "Saturday, 26 December 2026 at 04:00 PM",
   "stations": [
     {
       "name": "7-Eleven Logan Village",
       "fuels": {
-        "91": 202.9,
-        "95": 219.9,
-        "98": 228.9,
+        "91": 200.9,
+        "95": 217.9,
+        "98": 226.9,
         "diesel": 253.9
       }
     },
