@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T04:00:48",
-  "last_updated_str": "Monday, 28 December 2026 at 04:00 AM",
+  "last_updated": "2026-12-28T08:00:50",
+  "last_updated_str": "Monday, 28 December 2026 at 08:00 AM",
   "stations": [
     {
       "name": "7-Eleven Logan Village",
@@ -68,9 +68,9 @@
     {
       "name": "United Loganlea",
       "fuels": {
-        "91": 195.9,
+        "91": 199.9,
         "95": null,
-        "98": 218.9,
+        "98": 222.9,
         "diesel": 259.9
       }
     },
@@ -80,15 +80,15 @@
         "91": 206.9,
         "95": 223.9,
         "98": 232.9,
-        "diesel": 264.4
+        "diesel": 262.9
       }
     },
     {
       "name": "BP Waterford",
       "fuels": {
         "91": null,
-        "95": 211.9,
-        "98": 220.9,
+        "95": 213.9,
+        "98": 222.9,
         "diesel": 245.9
       }
     }
