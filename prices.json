@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T12:00:51",
-  "last_updated_str": "Tuesday, 29 December 2026 at 12:00 PM",
+  "last_updated": "2026-12-29T16:00:53",
+  "last_updated_str": "Tuesday, 29 December 2026 at 04:00 PM",
   "stations": [
     {
       "name": "7-Eleven Logan Village",
@@ -68,9 +68,9 @@
     {
       "name": "United Loganlea",
       "fuels": {
-        "91": 199.9,
+        "91": 205.9,
         "95": null,
-        "98": 222.9,
+        "98": 228.9,
         "diesel": 259.9
       }
     },
