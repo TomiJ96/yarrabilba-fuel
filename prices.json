@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T04:00:49",
-  "last_updated_str": "Saturday, 02 January 2027 at 04:00 AM",
+  "last_updated": "2027-01-02T12:00:43",
+  "last_updated_str": "Saturday, 02 January 2027 at 12:00 PM",
   "stations": [
     {
       "name": "7-Eleven Logan Village",
@@ -87,9 +87,9 @@
       "name": "BP Waterford",
       "fuels": {
         "91": null,
-        "95": 218.9,
-        "98": 227.9,
-        "diesel": 251.9
+        "95": 220.9,
+        "98": 229.9,
+        "diesel": 249.9
       }
     }
   ]
